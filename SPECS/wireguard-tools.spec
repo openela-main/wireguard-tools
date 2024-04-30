@@ -1,9 +1,9 @@
 Name:           wireguard-tools
 Version:        1.0.20210914
-Release:        2%{?dist}
+Release:        3%{?dist}
 URL:            https://www.wireguard.com/
 Summary:        Fast, modern, secure VPN tunnel
-License:        GPLv2
+License:        GPL-2.0-only
 
 Source0:        https://git.zx2c4.com/wireguard-tools/snapshot/wireguard-tools-%{version}.tar.xz
 
@@ -51,6 +51,9 @@ WITH_BASHCOMPLETION=yes WITH_WGQUICK=yes WITH_SYSTEMDUNITS=yes -C src
 %{_mandir}/man8/wg-quick.8*
 
 %changelog
+* Fri Aug 11 2023 Hangbin Liu <haliu@redhat.com> - 1.0.20210914-3
+- Convert spec license tag to SPDX format (RHELMISC-1353)
+
 * Tue Aug 23 2022 Hangbin Liu <haliu@redhat.com> - 1.0.20210914-2
 - Add resolvconf requirement (rhbz#2120112)
 
