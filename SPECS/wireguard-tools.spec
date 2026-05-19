@@ -1,6 +1,6 @@
 Name:           wireguard-tools
-Version:        1.0.20210914
-Release:        6%{?dist}
+Version:        1.0.20250521
+Release:        1%{?dist}
 URL:            https://www.wireguard.com/
 Summary:        Fast, modern, secure VPN tunnel
 License:        GPL-2.0-only
@@ -51,6 +51,9 @@ WITH_BASHCOMPLETION=yes WITH_WGQUICK=yes WITH_SYSTEMDUNITS=yes -C src
 %{_mandir}/man8/wg-quick.8*
 
 %changelog
+* Wed Sep 24 2025 Hangbin Liu <haliu@redhat.com> - 1.0.20250521-1
+- Bump to new release (RHEL-116973)
+
 * Tue Oct 29 2024 Troy Dawson <tdawson@redhat.com> - 1.0.20210914-6
 - Bump release for October 2024 mass rebuild:
   Resolves: RHEL-64018
